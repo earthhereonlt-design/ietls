@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Journey",
+  "description": "Visualize your progress, prep strategies, and track your band scores with a premium, glassmorphic VisionOS-inspired dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
